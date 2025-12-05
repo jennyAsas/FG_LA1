@@ -1,0 +1,103 @@
+<div class="body">
+  <h1>{{ name }}</h1>
+  <hr />
+
+  <h2>{{ title1 }}</h2>
+  <hr />
+
+  <table>
+    <tr>
+      <th>Age:</th>
+      <td>{{ age }}</td>
+    </tr>
+    <tr>
+      <th>Gender:</th>
+      <td>{{ gender }}</td>
+    </tr>
+    <tr>
+      <th>Date of Birth:</th>
+      <td>{{ date_of_birth }}</td>
+    </tr>
+    <tr>
+      <th>Place of Birth:</th>
+      <td>{{ place_of_birth }}</td>
+    </tr>
+    <tr>
+      <th>Contact Number:</th>
+      <td>{{ contact_number }}</td>
+    </tr>
+    <tr>
+      <th>Baguio Address:</th>
+      <td>{{ address }}</td>
+    </tr>
+  </table>
+  <br />
+
+  <hr />
+  <h2>{{ title2 }}</h2>
+  <hr />
+
+  <table>
+    <tr>
+      <th>College</th>
+      <td [innerHTML]="college">{{ college }} <br /></td>
+    </tr>
+    <br />
+    <tr>
+      <th>Senior High School</th>
+      <td [innerHTML]="seniorHigh">{{ seniorHigh }} <br /></td>
+    </tr>
+    <br />
+    <tr>
+      <th>Junior High School</th>
+      <td [innerHTML]="juniorHigh">{{ juniorHigh }} <br /></td>
+    </tr>
+  </table>
+  <br />
+  <hr />
+
+  <h2>{{ title3 }}</h2>
+  <hr />
+
+  <table>
+    <tr>
+      <th>Awards and Achievements</th>
+      <td [innerHTML]="awards">{{ awards }}</td>
+    </tr>
+  </table>
+  <br />
+  <hr />
+
+  <h2>{{ title4 }}</h2>
+  <hr />
+
+  <table>
+    <tr>
+      <th>Skills</th>
+      <td>
+        <ul>
+          <li>{{ skill }}</li>
+          <li>{{ skill }}</li>
+          <li>{{ skill2 }}</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+  <hr />
+  <br />
+
+  <table>
+    <tr>
+      <th>Talents</th>
+      <td>
+        <ul>
+          <li>{{ talent1 }}</li>
+          <li>{{ talent2 }}</li>
+          <li>{{ talent3 }}</li>
+          <li>{{ talent4 }}</li>
+          <li>{{ talent5 }}</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+</div>
